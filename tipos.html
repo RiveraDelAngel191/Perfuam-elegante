@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Fragancias | NOIR & OR</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">NOIR & OR</a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="tipos.html">Tipos de Fragancias</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="exclusivas.html">Exclusivas</a>
+            <button class="btn-carrito-nav" onclick="abrirCarrito()">Carrito (<span id="contador-carrito">0</span>)</button>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <div class="titulo-seccion">
+            <h2>Familias Olfativas</h2>
+            <p>Aprende a identificar las notas que mejor se adaptan a tu piel y personalidad</p>
+        </div>
+
+        <div class="grid-tipos">
+            <div class="card-tipo">
+                <h3>1. Cítricas (Hespérides)</h3>
+                <p>Elaboradas a partir de cáscaras de frutas como bergamota, limón, naranja, mandarina y pomelo. Transmiten energía, limpieza y vitalidad inmediata.</p>
+                <span>Ideal para: Días calurosos, oficina, escuela y uso diario.</span>
+            </div>
+
+            <div class="card-tipo">
+                <h3>2. Acuáticas y Marinas</h3>
+                <p>Evocan la brisa del océano, el aire fresco después de la lluvia y notas ozónicas limpias. Son ligeras, modernas y sumamente refrescantes.</p>
+                <span>Ideal para: Climas cálidos, deporte y salidas casuales de día.</span>
+            </div>
+
+            <div class="card-tipo">
+                <h3>3. Amaderadas</h3>
+                <p>Construidas sobre notas cálidas y profundas como sándalo, cedro, vetiver y pachulí. Aportan carácter, elegancia, madurez y gran fijación en la piel.</p>
+                <span>Ideal para: Trabajo, reuniones formales, otoño e invierno.</span>
+            </div>
+
+            <div class="card-tipo">
+                <h3>4. Orientales / Especiadas</h3>
+                <p>Sensuales, intensas y envolventes. Combinan vainilla, ámbar, resinas, canela, pimienta y cardamomo para crear una estela magnética y duradera.</p>
+                <span>Ideal para: Citas nocturnas, fiestas y eventos de gala.</span>
+            </div>
+
+            <div class="card-tipo">
+                <h3>5. Florales</h3>
+                <p>La familia más amplia y versátil. Utiliza rosa, jazmín, iris, azahar o lavanda. Puede ir desde lo delicado y romántico hasta lo opulento.</p>
+                <span>Ideal para: Primavera, eventos sociales y uso versátil día/noche.</span>
+            </div>
+
+            <div class="card-tipo">
+                <h3>6. Gourmand (Dulces)</h3>
+                <p>Aromas "comestibles" y adictivos con notas de caramelo, café, cacao, haba tonka, almendra y vainilla tostada. Juveniles y llamativos.</p>
+                <span>Ideal para: Fiestas, salidas nocturnas y climas fríos.</span>
+            </div>
+
+            <div class="card-tipo">
+                <h3>7. Fougère (Aromáticas)</h3>
+                <p>Clásicas y masculinas, combinan la frescura de la lavanda y hierbas aromáticas (romero, salvia) con musgo de roble y cumarina.</p>
+                <span>Ideal para: Todo el año, oficina y estilo clásico impecable.</span>
+            </div>
+
+            <div class="card-tipo">
+                <h3>8. Cuero y Oud</h3>
+                <p>Las notas más lujosas y oscuras de la perfumería. El cuero ahumado y la madera de agar (Oud) crean fragancias imponentes de alta perfumería.</p>
+                <span>Ideal para: Noches especiales, coleccionistas y máxima distinción.</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Carrito compartido -->
+    <div id="modal-carrito" class="modal-carrito">
+        <div>
+            <div class="carrito-header">
+                <h3>Tu Selección</h3>
+                <button class="cerrar-carrito" onclick="cerrarCarrito()">&times;</button>
+            </div>
+            <div id="lista-carrito" class="lista-carrito"></div>
+        </div>
+        <div class="carrito-footer">
+            <h4>Total: $<span id="total-carrito">0</span> MXN</h4><br>
+            <button class="btn-agregar" onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>NOIR & OR Perfumería &copy; 2026</footer>
+    <script src="carrito.js"></script>
+</body>
+</html>

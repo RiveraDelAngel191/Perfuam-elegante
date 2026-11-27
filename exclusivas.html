@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colección Privada | NOIR & OR</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="tema-exclusivo">
+
+    <header>
+        <a href="index.html" class="logo">NOIR & OR</a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="tipos.html">Tipos de Fragancias</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="exclusivas.html" style="color: #d4af37;">Exclusivas</a>
+            <button class="btn-carrito-nav" style="background: #d4af37;" onclick="abrirCarrito()">Carrito (<span id="contador-carrito">0</span>)</button>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <div class="titulo-seccion">
+            <h2>Colección Privada & Alta Perfumería Nicho</h2>
+            <p>Las joyas más codiciadas y mejor valoradas de la perfumería mundial</p>
+        </div>
+
+        <!-- ==================== EXCLUSIVOS PARA ÉL ==================== -->
+        <div class="seccion-genero">
+            <h3>Para Él — Alta Perfumería</h3>
+            <span>Selección Masculina & Nicho</span>
+        </div>
+
+        <div class="grid-productos">
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex1.jpg" alt="Creed Aventus"></div>
+                    <div class="marca" style="color:#aaa;">House of Creed</div>
+                    <h3>Creed Aventus</h3>
+                    <div class="estrellas">★★★★★ (4.9 / 5)</div>
+                    <div class="etiquetas">Piña • Abedul Ahumado • Ámbar Gris</div>
+                </div>
+                <div>
+                    <div class="precio">$8,900 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Creed Aventus', 8900)">Adquirir Pieza</button>
+                </div>
+            </div>
+
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex3.jpg" alt="Parfums de Marly Layton"></div>
+                    <div class="marca" style="color:#aaa;">Parfums de Marly</div>
+                    <h3>Layton Exclusif</h3>
+                    <div class="estrellas">★★★★★ (4.9 / 5)</div>
+                    <div class="etiquetas">Manzana • Vainilla • Cardamomo • Oud</div>
+                </div>
+                <div>
+                    <div class="precio">$7,400 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Parfums de Marly Layton', 7400)">Adquirir Pieza</button>
+                </div>
+            </div>
+
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex4.jpg" alt="Tom Ford Oud Wood"></div>
+                    <div class="marca" style="color:#aaa;">Tom Ford Private Blend</div>
+                    <h3>Oud Wood</h3>
+                    <div class="estrellas">★★★★★ (4.8 / 5)</div>
+                    <div class="etiquetas">Madera de Oud • Sándalo • Palo de Rosa</div>
+                </div>
+                <div>
+                    <div class="precio">$7,950 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Tom Ford Oud Wood', 7950)">Adquirir Pieza</button>
+                </div>
+            </div>
+
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex5.jpg" alt="Xerjoff Naxos"></div>
+                    <div class="marca" style="color:#aaa;">Xerjoff 1861</div>
+                    <h3>XJ 1861 Naxos</h3>
+                    <div class="estrellas">★★★★★ (5.0 / 5)</div>
+                    <div class="etiquetas">Miel • Hoja de Tabaco • Lavanda • Canela</div>
+                </div>
+                <div>
+                    <div class="precio">$6,800 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Xerjoff Naxos', 6800)">Adquirir Pieza</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== EXCLUSIVOS PARA ELLA ==================== -->
+        <div class="seccion-genero">
+            <h3>Para Ella — Alta Perfumería</h3>
+            <span>Selección Femenina & Nicho</span>
+        </div>
+
+        <div class="grid-productos">
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex2.jpg" alt="Baccarat Rouge 540"></div>
+                    <div class="marca" style="color:#aaa;">Maison Francis Kurkdjian</div>
+                    <h3>Baccarat Rouge 540 Extrait</h3>
+                    <div class="estrellas">★★★★★ (5.0 / 5)</div>
+                    <div class="etiquetas">Azafrán • Almendra Amarga • Cedro</div>
+                </div>
+                <div>
+                    <div class="precio">$10,500 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Baccarat Rouge 540 Extrait', 10500)">Adquirir Pieza</button>
+                </div>
+            </div>
+
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex7.jpg" alt="Parfums de Marly Delina Exclusif"></div>
+                    <div class="marca" style="color:#aaa;">Parfums de Marly</div>
+                    <h3>Delina Exclusif</h3>
+                    <div class="estrellas">★★★★★ (4.9 / 5)</div>
+                    <div class="etiquetas">Rosa Damascena • Lichi • Incienso</div>
+                </div>
+                <div>
+                    <div class="precio">$7,650 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Delina Exclusif', 7650)">Adquirir Pieza</button>
+                </div>
+            </div>
+
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex6.jpg" alt="Le Labo Santal 33"></div>
+                    <div class="marca" style="color:#aaa;">Le Labo New York</div>
+                    <h3>Santal 33</h3>
+                    <div class="estrellas">★★★★★ (4.8 / 5)</div>
+                    <div class="etiquetas">Sándalo • Papiro • Cuero • Cardamomo</div>
+                </div>
+                <div>
+                    <div class="precio">$6,900 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Le Labo Santal 33', 6900)">Adquirir Pieza</button>
+                </div>
+            </div>
+
+            <div class="producto">
+                <div>
+                    <div class="img-placeholder"><img src="img/ex8.jpg" alt="Tom Ford Lost Cherry"></div>
+                    <div class="marca" style="color:#aaa;">Tom Ford Private Blend</div>
+                    <h3>Lost Cherry</h3>
+                    <div class="estrellas">★★★★★ (4.9 / 5)</div>
+                    <div class="etiquetas">Cereza Negra • Almendra • Rosa Turca</div>
+                </div>
+                <div>
+                    <div class="precio">$8,400 MXN</div>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Tom Ford Lost Cherry', 8400)">Adquirir Pieza</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Carrito compartido -->
+    <div id="modal-carrito" class="modal-carrito">
+        <div>
+            <div class="carrito-header">
+                <h3>Tu Selección Exclusiva</h3>
+                <button class="cerrar-carrito" onclick="cerrarCarrito()">&times;</button>
+            </div>
+            <div id="lista-carrito" class="lista-carrito"></div>
+        </div>
+        <div class="carrito-footer">
+            <h4>Total: $<span id="total-carrito">0</span> MXN</h4><br>
+            <button class="btn-agregar" onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>NOIR & OR Colección Privada &copy; 2026</footer>
+    <script src="carrito.js"></script>
+</body>
+</html>

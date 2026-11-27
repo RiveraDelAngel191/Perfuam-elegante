@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | NOIR & OR</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">NOIR & OR</a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="tipos.html">Tipos de Fragancias</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="exclusivas.html">Exclusivas</a>
+            <button class="btn-carrito-nav" onclick="abrirCarrito()">Carrito (<span id="contador-carrito">0</span>)</button>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <div class="titulo-seccion">
+            <h2>Descubre tu Fragancia Ideal</h2>
+            <p>Explora nuestra selección para Él y para Ella, o filtra según tu estilo</p>
+        </div>
+
+        <!-- Barra de Filtros -->
+        <div class="filtros">
+            <select id="filtro-genero" onchange="filtrarPerfumes()">
+                <option value="todos">Género: Todos</option>
+                <option value="hombre">Para Hombre</option>
+                <option value="mujer">Para Mujer</option>
+            </select>
+
+            <select id="filtro-momento" onchange="filtrarPerfumes()">
+                <option value="todos">Momento: Todos</option>
+                <option value="dia">De Día</option>
+                <option value="noche">De Noche</option>
+            </select>
+
+            <select id="filtro-ocasion" onchange="filtrarPerfumes()">
+                <option value="todos">Ocasión: Todas</option>
+                <option value="trabajo">Trabajo / Escuela</option>
+                <option value="fiesta">Fiesta / Salir</option>
+                <option value="joven">Juvenil / Casual</option>
+            </select>
+
+            <select id="filtro-aroma" onchange="filtrarPerfumes()">
+                <option value="todos">Aroma: Todos</option>
+                <option value="citrico">Cítrico</option>
+                <option value="acuatico">Acuático</option>
+                <option value="amaderado">Amaderado</option>
+                <option value="dulce">Dulce / Gourmand</option>
+                <option value="floral">Floral</option>
+            </select>
+        </div>
+
+        <!-- ==================== SECCIÓN HOMBRES ==================== -->
+        <div id="bloque-hombre">
+            <div class="seccion-genero">
+                <h3>Para Él</h3>
+                <span>Fragancias Masculinas</span>
+            </div>
+
+            <div class="grid-productos">
+                <div class="producto" data-genero="hombre" data-momento="dia" data-ocasion="trabajo" data-aroma="citrico">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p1.jpg" alt="Dior Sauvage EDT"></div>
+                        <div class="marca">Christian Dior</div>
+                        <h3>Sauvage Eau de Toilette</h3>
+                        <div class="etiquetas">Día • Trabajo/Escuela • Cítrico</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,650 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Dior Sauvage EDT', 2650)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="hombre" data-momento="dia" data-ocasion="trabajo" data-aroma="amaderado">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p2.jpg" alt="Bleu de Chanel EDP"></div>
+                        <div class="marca">Chanel</div>
+                        <h3>Bleu de Chanel EDP</h3>
+                        <div class="etiquetas">Día • Trabajo • Amaderado</div>
+                    </div>
+                    <div>
+                        <div class="precio">$3,400 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Bleu de Chanel EDP', 3400)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="hombre" data-momento="dia" data-ocasion="joven" data-aroma="acuatico">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p3.jpg" alt="Acqua di Giò Profondo"></div>
+                        <div class="marca">Giorgio Armani</div>
+                        <h3>Acqua di Giò Profondo</h3>
+                        <div class="etiquetas">Día • Juvenil/Escuela • Acuático</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,790 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Acqua di Giò Profondo', 2790)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="hombre" data-momento="noche" data-ocasion="fiesta" data-aroma="dulce">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p4.jpg" alt="JPG Le Male Elixir"></div>
+                        <div class="marca">Jean Paul Gaultier</div>
+                        <h3>Le Male Elixir</h3>
+                        <div class="etiquetas">Noche • Fiesta/Salir • Dulce</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,950 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('JPG Le Male Elixir', 2950)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="hombre" data-momento="noche" data-ocasion="fiesta" data-aroma="dulce">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p5.jpg" alt="Stronger With You Intensely"></div>
+                        <div class="marca">Emporio Armani</div>
+                        <h3>Stronger With You Intensely</h3>
+                        <div class="etiquetas">Noche • Fiesta/Salir • Dulce</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,600 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Stronger With You Intensely', 2600)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="hombre" data-momento="dia" data-ocasion="joven" data-aroma="citrico">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p6.jpg" alt="Versace Eros"></div>
+                        <div class="marca">Versace</div>
+                        <h3>Versace Eros</h3>
+                        <div class="etiquetas">Día • Juvenil/Fiesta • Cítrico</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,150 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Versace Eros', 2150)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="hombre" data-momento="dia" data-ocasion="trabajo" data-aroma="amaderado">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p9.jpg" alt="Terre d'Hermès"></div>
+                        <div class="marca">Hermès</div>
+                        <h3>Terre d'Hermès Pure Perfume</h3>
+                        <div class="etiquetas">Día • Trabajo • Amaderado</div>
+                    </div>
+                    <div>
+                        <div class="precio">$3,250 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Terre d\'Hermès', 3250)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="hombre" data-momento="noche" data-ocasion="trabajo" data-aroma="amaderado">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p12.jpg" alt="YSL Y EDP"></div>
+                        <div class="marca">Yves Saint Laurent</div>
+                        <h3>Y Eau de Parfum</h3>
+                        <div class="etiquetas">Noche • Trabajo/Salir • Amaderado</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,920 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('YSL Y Eau de Parfum', 2920)">Agregar al carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== SECCIÓN MUJERES ==================== -->
+        <div id="bloque-mujer">
+            <div class="seccion-genero">
+                <h3>Para Ella</h3>
+                <span>Fragancias Femeninas</span>
+            </div>
+
+            <div class="grid-productos">
+                <div class="producto" data-genero="mujer" data-momento="noche" data-ocasion="fiesta" data-aroma="floral">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p7.jpg" alt="YSL Libre Intense"></div>
+                        <div class="marca">Yves Saint Laurent</div>
+                        <h3>Libre Eau de Parfum Intense</h3>
+                        <div class="etiquetas">Noche • Fiesta/Salir • Floral</div>
+                    </div>
+                    <div>
+                        <div class="precio">$3,100 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('YSL Libre Intense', 3100)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="mujer" data-momento="noche" data-ocasion="fiesta" data-aroma="dulce">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p8.jpg" alt="Carolina Herrera Good Girl"></div>
+                        <div class="marca">Carolina Herrera</div>
+                        <h3>Good Girl Eau de Parfum</h3>
+                        <div class="etiquetas">Noche • Fiesta/Salir • Dulce</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,890 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('CH Good Girl EDP', 2890)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="mujer" data-momento="dia" data-ocasion="joven" data-aroma="acuatico">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p10.jpg" alt="D&G Light Blue Intense"></div>
+                        <div class="marca">Dolce & Gabbana</div>
+                        <h3>Light Blue Eau Intense</h3>
+                        <div class="etiquetas">Día • Juvenil/Escuela • Acuático</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,290 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('D&G Light Blue Intense', 2290)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="mujer" data-momento="dia" data-ocasion="trabajo" data-aroma="floral">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p11.jpg" alt="Miss Dior Blooming Bouquet"></div>
+                        <div class="marca">Christian Dior</div>
+                        <h3>Miss Dior Blooming Bouquet</h3>
+                        <div class="etiquetas">Día • Trabajo/Escuela • Floral</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,850 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Miss Dior Blooming Bouquet', 2850)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="mujer" data-momento="dia" data-ocasion="trabajo" data-aroma="floral">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p13.jpg" alt="Chanel Coco Mademoiselle"></div>
+                        <div class="marca">Chanel</div>
+                        <h3>Coco Mademoiselle EDP</h3>
+                        <div class="etiquetas">Día • Trabajo • Floral</div>
+                    </div>
+                    <div>
+                        <div class="precio">$3,550 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Coco Mademoiselle EDP', 3550)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="mujer" data-momento="noche" data-ocasion="fiesta" data-aroma="dulce">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p14.jpg" alt="Lancôme La Vie Est Belle"></div>
+                        <div class="marca">Lancôme</div>
+                        <h3>La Vie Est Belle</h3>
+                        <div class="etiquetas">Noche • Fiesta/Salir • Dulce</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,750 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('La Vie Est Belle', 2750)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="mujer" data-momento="dia" data-ocasion="joven" data-aroma="dulce">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p15.jpg" alt="Ariana Grande Cloud"></div>
+                        <div class="marca">Ariana Grande</div>
+                        <h3>Cloud Eau de Parfum</h3>
+                        <div class="etiquetas">Día • Juvenil/Escuela • Dulce</div>
+                    </div>
+                    <div>
+                        <div class="precio">$1,690 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('Ariana Grande Cloud', 1690)">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="producto" data-genero="mujer" data-momento="noche" data-ocasion="fiesta" data-aroma="dulce">
+                    <div>
+                        <div class="img-placeholder"><img src="img/p16.jpg" alt="YSL Black Opium"></div>
+                        <div class="marca">Yves Saint Laurent</div>
+                        <h3>Black Opium Eau de Parfum</h3>
+                        <div class="etiquetas">Noche • Fiesta/Salir • Dulce</div>
+                    </div>
+                    <div>
+                        <div class="precio">$2,980 MXN</div>
+                        <button class="btn-agregar" onclick="agregarAlCarrito('YSL Black Opium', 2980)">Agregar al carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Carrito compartido -->
+    <div id="modal-carrito" class="modal-carrito">
+        <div>
+            <div class="carrito-header">
+                <h3>Tu Selección</h3>
+                <button class="cerrar-carrito" onclick="cerrarCarrito()">&times;</button>
+            </div>
+            <div id="lista-carrito" class="lista-carrito"></div>
+        </div>
+        <div class="carrito-footer">
+            <h4>Total: $<span id="total-carrito">0</span> MXN</h4><br>
+            <button class="btn-agregar" onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>NOIR & OR Perfumería &copy; 2026</footer>
+    <script src="carrito.js"></script>
+</body>
+</html>
